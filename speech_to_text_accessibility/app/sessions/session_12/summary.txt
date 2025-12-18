@@ -1,0 +1,1 @@
+ supervised learning is a type of machine learning where algorithm learns from labeled data input of output pairs. It's primarily used for classification and regression. In such tasks such as image recognition fraud detection and predictive analytics the main challenge is acquiring large accurately labeled data set.

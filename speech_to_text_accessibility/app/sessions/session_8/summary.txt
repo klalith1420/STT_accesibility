@@ -1,0 +1,1 @@
+Computer vision is an AI field that teaches computers to interpret and understand the visual world using images and videos. It works by acquiring, processing and understanding images to extract meaningful information, mimicking human but on a massive automated scale.

@@ -1,0 +1,1 @@
+We have trained a model called ChatGPT which interacts in a conversational way. Chat GPT can answer follow-up questions admitted  mistakes challenge incorrect premises and reject inappropriate.

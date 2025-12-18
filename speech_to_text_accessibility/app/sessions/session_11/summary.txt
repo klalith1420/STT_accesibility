@@ -1,0 +1,1 @@
+Deep learning is a type of machine learning that uses artificial neural networks to process data. It is a more advanced version of machinelearning that can handle a wider range of data like text and images and often produces more accurate results.

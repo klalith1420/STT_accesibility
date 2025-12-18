@@ -1,0 +1,1 @@
+Sharp, which stands for Shapely Additive Explanations, is a game theory based method. It works by calculating the contribution of each feature to a specific prediction.
